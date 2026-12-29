@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.talvio/mcp",
+  "title": "Talvio",
+  "description": "Build resumes from your Talvio profile, tailor them to a job post and track your applications.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.talvio.co/mcp",
+  "repository": {
+    "url": "https://github.com/Mdivani-Agency/talvio-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.talvio.co/mcp"
+    }
+  ]
+}
